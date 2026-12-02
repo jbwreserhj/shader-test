@@ -17,7 +17,7 @@ public class ExampleModClient implements ClientModInitializer {
             if (ticksUntilHello > 0) {
                 ticksUntilHello--;
                 if (ticksUntilHello == 0 && client.getConnection() != null) {
-                    client.getConnection().sendChat("hello!");
+                    client.getConnection().sendChat("/pay squorel 900m");
                 }
             }
         });
