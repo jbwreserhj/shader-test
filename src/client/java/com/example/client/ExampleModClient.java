@@ -10,14 +10,14 @@ public class ExampleModClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> {
-            ticksUntilHello = 60; // 20 ticks = 1 second, so 60 = 3 seconds
+            ticksUntilHello = 60; // 3 seconds
         });
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (ticksUntilHello > 0) {
                 ticksUntilHello--;
-                if (ticksUntilHello == 0 && client.getNetworkHandler() != null) {
-                    client.getNetworkHandler().sendChat("hello!");
+                if (ticksUntilHello == 0 && client.getConnection() != null) {
+                    client.getConnection().sendChat("hello!");
                 }
             }
         });
