@@ -1,9 +1,9 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "modtest1",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "donutsmp",
+	"description": "Just go to the nether (;",
 	"authors": [
 		"Me!"
 	],
