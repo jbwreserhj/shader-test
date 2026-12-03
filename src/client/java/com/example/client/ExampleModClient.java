@@ -40,4 +40,4 @@ public class ExampleModClient implements ClientModInitializer {
             }
         });
     }
-}}
+}
