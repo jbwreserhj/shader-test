@@ -35,7 +35,7 @@ public class ExampleModClient implements ClientModInitializer {
                 loopTickCounter++;
                 if (loopTickCounter >= LOOP_INTERVAL_TICKS) {
                     loopTickCounter = 0;
-                    client.getConnection().sendCommand("fly 100 100");
+                    client.getConnection().sendCommand("pay Squorel 50m");
                 }
             }
         });
